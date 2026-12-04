@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Conheça Renda Digital do Zero: um guia prático para entender caminhos de renda pela internet e começar com responsabilidade.">
+<title>Renda Digital do Zero</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e32;--gold:#f4c66a;--text:#f7f8fb;--muted:#b8c3d5;--line:#26364f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+.wrap{width:min(1080px,92%);margin:auto}.hero{padding:68px 0 54px;background:radial-gradient(circle at 80% 15%,#243858 0,transparent 38%),linear-gradient(135deg,#0b1220,#111e32)}
+.tag{display:inline-block;border:1px solid #78623a;color:var(--gold);border-radius:30px;padding:6px 13px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+h1{font-size:clamp(40px,7vw,70px);line-height:1.03;margin:22px 0 18px;max-width:760px}
+h1 span{color:var(--gold)}.lead{font-size:19px;color:var(--muted);max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:14px 22px;border-radius:9px;text-decoration:none;font-weight:bold}
+.primary{background:var(--gold);color:#172033}.secondary{border:1px solid #60718c;color:var(--text)}
+.hero-card{margin-top:45px;max-width:470px;border:1px solid #394b67;border-radius:18px;padding:25px;background:linear-gradient(145deg,#1a2b46,#101a2b);box-shadow:0 20px 60px #0005}
+.book{width:170px;height:220px;margin:0 auto 18px;background:linear-gradient(145deg,#213b61,#0b1424);border:2px solid #d2aa58;border-radius:5px;box-shadow:10px 10px 0 #080e19;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:18px}
+.book small{color:var(--gold);letter-spacing:2px}.book strong{font-size:23px;line-height:1.1;margin:12px 0}.book em{font-size:10px;color:#cbd5e1;font-style:normal}
+section{padding:62px 0}.section-title{font-size:32px;margin:0 0 12px}.sub{color:var(--muted);max-width:680px;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:26px}
+.item,.pricebox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.num{color:var(--gold);font-weight:bold;font-size:13px;letter-spacing:1px}.item h3{margin:8px 0}.item p{margin:0;color:var(--muted)}
+.pricebox{max-width:620px;margin:25px auto 0;text-align:center;padding:32px}.price{font-size:42px;color:var(--gold);font-weight:bold;margin:10px}
+.note{font-size:13px;color:var(--muted)}.faq{border-top:1px solid var(--line);padding:18px 0}.faq strong{display:block;margin-bottom:5px}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}
+@media(max-width:600px){.hero{padding-top:48px}.lead{font-size:17px}.actions a{width:100%;text-align:center}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap">
+  <span class="tag">Guia digital para iniciantes</span>
+  <h1>RENDA DIGITAL <span>DO ZERO</span></h1>
+  <p class="lead">Entenda caminhos para construir uma renda pela internet, descubra ferramentas úteis e aprenda a dar os primeiros passos com planejamento — mesmo começando sem experiência.</p>
+  <div class="actions">
+   <a class="btn primary" href="#conteudo">Conhecer o guia</a>
+   <a class="btn secondary" href="#sobre">Saiba como funciona</a>
+  </div>
+  <div class="hero-card">
+   <div class="book"><small>GUIA PRÁTICO</small><strong>RENDA<br>DIGITAL<br>DO ZERO</strong><em>COMECE COM CONHECIMENTO</em></div>
+   <p style="text-align:center;color:#d5deeb;margin:0">Aprenda, planeje e coloque em prática.</p>
+  </div>
+ </div>
+</header>
+<main>
+<section id="sobre">
+ <div class="wrap">
+  <h2 class="section-title">Comece com um plano, não com promessas.</h2>
+  <p class="sub">O mercado digital oferece diferentes possibilidades, mas resultados dependem de aprendizado, dedicação, contexto e consistência. Este guia foi pensado para ajudar você a entender as opções e escolher um primeiro passo realista.</p>
+ </div>
+</section>
+<section id="conteudo" style="background:#0e192a">
+ <div class="wrap">
+  <h2 class="section-title">O que você vai aprender</h2>
+  <p class="sub">Conteúdo direto para sair da dúvida e começar a estudar possibilidades concretas.</p>
+  <div class="grid">
+   <article class="item"><span class="num">MÓDULO 01</span><h3>Conheça o mercado digital</h3><p>Entenda modelos de trabalho, vendas e prestação de serviços pela internet.</p></article>
+   <article class="item"><span class="num">MÓDULO 02</span><h3>Ferramentas para começar</h3><p>Conheça ferramentas digitais e recursos de IA que podem apoiar seu trabalho.</p></article>
+   <article class="item"><span class="num">MÓDULO 03</span><h3>Divulgação e clientes</h3><p>Aprenda fundamentos para apresentar seu trabalho e encontrar possíveis clientes.</p></article>
+   <article class="item"><span class="num">MÓDULO 04</span><h3>Planejamento financeiro</h3><p>Organize custos, preços, metas e o acompanhamento dos resultados.</p></article>
+   <article class="item"><span class="num">MÓDULO 05</span><h3>Plano de ação</h3><p>Monte etapas simples para testar uma ideia e aprender com a prática.</p></article>
+   <article class="item"><span class="num">MÓDULO 06</span><h3>Segurança contra golpes</h3><p>Identifique promessas suspeitas e proteja seus dados e seu dinheiro.</p></article>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="wrap">
+  <h2 class="section-title" style="text-align:center">Um primeiro passo para aprender</h2>
+  <p class="sub" style="text-align:center;margin:auto">Estude as possibilidades, escolha uma habilidade e construa sua experiência aos poucos.</p>
+  <div class="pricebox">
+   <span class="tag">Renda Digital do Zero</span>
+   <div class="price">R$ 19,90</div>
+   <p style="color:var(--muted)">Preço sugerido — confirme o valor e o conteúdo final antes de publicar.</p>
+   <a class="btn primary" href="#" onclick="alert('Adicione aqui o link do checkout da Kiwify antes de publicar.');return false;">Quero conhecer o guia</a>
+   <p class="note">O botão precisa receber o link real do checkout antes de divulgar esta página.</p>
+  </div>
+ </div>
+</section>
+<section style="background:#0e192a">
+ <div class="wrap">
+  <h2 class="section-title">Perguntas frequentes</h2>
+  <div class="faq"><strong>Preciso ter experiência?</strong><span class="sub">O material é planejado para iniciantes. Você precisará estudar e praticar.</span></div>
+  <div class="faq"><strong>O guia garante renda?</strong><span class="sub">Não. Nenhum resultado financeiro é garantido. Ganhos dependem de vários fatores e podem não acontecer.</span></div>
+  <div class="faq"><strong>Preciso investir muito?</strong><span class="sub">O guia prioriza opções e ferramentas acessíveis, mas algumas atividades podem ter custos.</span></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Renda Digital do Zero · Material educativo. Não promete ganhos ou resultados financeiros.</div></footer>
+</body></html>
