@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Guia educativo para aprender os fundamentos do mercado digital, com aulas práticas para iniciantes.">
+<title>Renda Digital do Zero — Módulo 01</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e32;--panel2:#172740;--gold:#f4c66b;--gold2:#ffd98b;--text:#f5f7fb;--muted:#b9c4d5;--line:#2b3a52;--green:#7bd6a2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+button{font:inherit;cursor:pointer}
+a{color:inherit}
+.wrap{width:min(1050px,92%);margin:auto}
+header{padding:18px 0;border-bottom:1px solid var(--line);background:#0b1220}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;letter-spacing:.3px}
+.brand span{color:var(--gold)}
+.nav small{color:var(--muted)}
+.hero{padding:54px 0 42px;background:radial-gradient(ellipse at top right,#1b3152 0%,#101c30 48%,#0b1220 100%)}
+.tag{display:inline-block;border:1px solid #806a3e;color:var(--gold);padding:7px 15px;border-radius:30px;letter-spacing:2px;font-size:12px;font-weight:700}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.08;margin:24px 0}
+h1 span{color:var(--gold)}
+.lead{font-size:clamp(18px,2.6vw,22px);color:var(--muted);max-width:760px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{border:1px solid var(--line);border-radius:12px;padding:14px 22px;background:transparent;color:var(--text);font-weight:700}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:#182033}
+.btn:hover{filter:brightness(1.08)}
+section{padding:42px 0}
+.section-title{font-size:clamp(28px,4vw,40px);line-height:1.2;margin:0 0 12px}
+.sub{color:var(--muted);margin:0 0 24px;font-size:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px}
+.card .num{color:var(--gold);font-weight:800;letter-spacing:1px;font-size:14px}
+.card h3{margin:12px 0 7px;font-size:21px}
+.card p{margin:0;color:var(--muted)}
+.module-card{cursor:pointer;text-align:left;width:100%;color:inherit;transition:.15s}
+.module-card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.module-card.active{border-color:var(--gold);box-shadow:0 0 0 1px #806a3e inset}
+.module-card:disabled{opacity:.68;cursor:default;transform:none}
+#classroom{display:none;background:#0e192a;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.class-layout{display:grid;grid-template-columns:280px 1fr;gap:22px;align-items:start}
+.lesson-list{display:grid;gap:9px}
+.lesson-link{width:100%;text-align:left;padding:13px 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--text)}
+.lesson-link.active{border-color:var(--gold);background:#1b2b44}
+.lesson-link small{display:block;color:var(--muted)}
+.lesson-content{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,34px)}
+.lesson-content h2{font-size:clamp(25px,4vw,34px);line-height:1.2;margin:10px 0 18px}
+.lesson-content h3{margin-top:28px}
+.lesson-content p,.lesson-content li{color:#d6deea}
+.lesson-content strong{color:#fff}
+.example,.tip,.exercise{border-radius:14px;padding:17px 19px;margin:20px 0}
+.example{background:#1a2b45;border-left:4px solid var(--gold)}
+.tip{background:#142d2b;border-left:4px solid var(--green)}
+.exercise{background:#18243a;border:1px solid var(--line)}
+.exercise label{display:block;margin:10px 0;color:#e4eaf3}
+.exercise input{margin-right:9px;accent-color:var(--gold)}
+.feedback{display:none;margin-top:12px;padding:12px;border-radius:10px;background:#142d2b;color:#baf0ce}
+.lesson-actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:28px}
+.progress-wrap{margin:18px 0}
+.progress-top{display:flex;justify-content:space-between;color:var(--muted);font-size:14px}
+.progress{height:9px;background:#26364d;border-radius:20px;overflow:hidden;margin-top:8px}
+.progress>div{height:100%;width:0;background:var(--gold);transition:width .2s}
+.note{font-size:14px;color:var(--muted)}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center}
+@media(max-width:760px){.class-layout{grid-template-columns:1fr}.lesson-list{grid-template-columns:1fr 1fr}.lesson-link{font-size:14px}.hero{padding-top:38px}}
+@media(max-width:430px){.lesson-list{grid-template-columns:1fr}.actions .btn{width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">RENDA DIGITAL <span>DO ZERO</span></div>
+    <small>Guia de aprendizagem para iniciantes</small>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="tag">GUIA DIGITAL PARA INICIANTES</span>
+      <h1>RENDA DIGITAL <span>DO ZERO</span></h1>
+      <p class="lead">Aprenda como funciona o mercado digital, conheça possibilidades de trabalho pela internet e organize seus primeiros passos com responsabilidade — sem promessas de dinheiro fácil.</p>
+      <div class="actions">
+        <button class="btn primary" onclick="document.getElementById('modulos').scrollIntoView()">Conhecer o guia</button>
+        <button class="btn" onclick="document.getElementById('como-funciona').scrollIntoView()">Saiba como funciona</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <h2 class="section-title">Como funciona o aprendizado</h2>
+      <p class="sub">Escolha um módulo, abra uma aula, estude o conteúdo e faça a atividade. Seu progresso fica salvo neste aparelho.</p>
+      <div class="cards">
+        <article class="card"><span class="num">01 · ESTUDE</span><h3>Aulas explicadas</h3><p>Conteúdo organizado em partes curtas, com linguagem simples e exemplos do cotidiano.</p></article>
+        <article class="card"><span class="num">02 · PRATIQUE</span><h3>Exercícios</h3><p>Atividades para conferir se você entendeu os conceitos antes de avançar.</p></article>
+        <article class="card"><span class="num">03 · AVANCE</span><h3>Acompanhe seu progresso</h3><p>Marque as aulas concluídas e retome seus estudos quando quiser.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="modulos">
+    <div class="wrap">
+      <h2 class="section-title">O que você vai aprender</h2>
+      <p class="sub">Comece pelo Módulo 01. Os próximos módulos serão adicionados depois.</p>
+      <div class="cards">
+        <button class="card module-card active" onclick="openModule()">
+          <span class="num">MÓDULO 01 · DISPONÍVEL</span>
+          <h3>Conheça o mercado digital</h3>
+          <p>Entenda modelos de trabalho, vendas e prestação de serviços pela internet.</p>
+        </button>
+        <article class="card"><span class="num">MÓDULO 02</span><h3>Ferramentas para começar</h3><p>Conheça ferramentas digitais e recursos de IA que podem apoiar seu trabalho.</p></article>
+        <article class="card"><span class="num">MÓDULO 03</span><h3>Divulgação e clientes</h3><p>Aprenda fundamentos para apresentar seu trabalho e encontrar possíveis clientes.</p></article>
+        <article class="card"><span class="num">MÓDULO 04</span><h3>Planejamento financeiro</h3><p>Aprenda a organizar metas, custos e registros com responsabilidade.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="classroom">
+    <div class="wrap">
+      <span class="tag">SALA DE AULA · MÓDULO 01</span>
+      <h2 class="section-title" style="margin-top:16px">Conheça o mercado digital</h2>
+      <p class="sub">Leia a aula, veja o exemplo e responda à atividade. Não é necessário ter experiência anterior.</p>
+      <div class="progress-wrap">
+        <div class="progress-top"><span>Seu progresso no módulo</span><span id="progressText">0 de 4 aulas concluídas</span></div>
+        <div class="progress"><div id="progressBar"></div></div>
+      </div>
+      <div class="class-layout">
+        <nav class="lesson-list" aria-label="Aulas do módulo">
+          <button class="lesson-link active" onclick="showLesson(0)">Aula 1 <small>O que é o mercado digital?</small></button>
+          <button class="lesson-link" onclick="showLesson(1)">Aula 2 <small>Como as pessoas trabalham?</small></button>
+          <button class="lesson-link" onclick="showLesson(2)">Aula 3 <small>Exemplos de serviços e produtos</small></button>
+          <button class="lesson-link" onclick="showLesson(3)">Aula 4 <small>Seus primeiros passos</small></button>
+        </nav>
+        <article class="lesson-content" id="lessonContent" aria-live="polite"></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Renda Digital do Zero · Conteúdo educativo. Resultados financeiros não são garantidos.</div></footer>
+
+<script>
+const lessons = [
+{
+ title:"Aula 1 — O que é o mercado digital?",
+ intro:"Mercado digital é o conjunto de atividades em que pessoas e empresas usam a internet para divulgar, oferecer, vender ou entregar produtos e serviços.",
+ parts:[
+  ["A internet é o ambiente, não o negócio","Ter um perfil em uma rede social ou criar um site, por si só, não significa ter uma renda. É preciso oferecer algo útil, encontrar pessoas interessadas e cumprir o que foi combinado."],
+  ["Quem participa desse mercado?","Há clientes que procuram soluções, profissionais que prestam serviços, empresas que vendem produtos e criadores que produzem conteúdo. Uma mesma pessoa pode participar de mais de uma forma."],
+  ["Como acontece uma venda ou contratação?","Em geral, alguém identifica uma necessidade, conhece uma oferta, compara opções, tira dúvidas e decide se quer contratar ou comprar. Depois, o vendedor ou profissional precisa entregar o que prometeu."]
+ ],
+ example:"Uma pequena loja de roupas pode publicar fotos dos produtos, responder perguntas pelo WhatsApp e combinar a entrega. A internet ajuda a loja a conversar com clientes, mas a loja ainda precisa informar preço, prazo e condições com clareza.",
+ activity:"Qual frase explica melhor o mercado digital?",
+ options:["É uma forma garantida de ganhar dinheiro rapidamente.","É o uso da internet para oferecer, divulgar, vender ou entregar produtos e serviços.","É apenas publicar vídeos nas redes sociais."],
+ answer:1,
+ explanation:"Isso mesmo. O mercado digital envolve várias atividades e exige trabalho, planejamento e responsabilidade."
+},
+{
+ title:"Aula 2 — Como as pessoas trabalham pela internet?",
+ intro:"Existem diferentes modelos de trabalho. Cada um exige habilidades, tempo, ferramentas e responsabilidades diferentes.",
+ parts:[
+  ["Prestação de serviços","Uma pessoa oferece uma habilidade para resolver uma necessidade de outra pessoa ou empresa. Exemplos: edição simples de vídeo, criação de artes, revisão de textos ou organização de informações."],
+  ["Produtos digitais","São materiais entregues em formato digital, como e-books, planilhas, modelos e aulas gravadas. É necessário que o material seja útil, original ou usado com autorização, e que a descrição seja honesta."],
+  ["Criação de conteúdo","Criadores publicam vídeos, textos, imagens ou áudios para informar, ensinar ou entreter. Construir público leva tempo; visualizações não significam pagamento automático."],
+  ["Comércio eletrônico","Lojas oferecem produtos pela internet. É preciso cuidar de estoque, atendimento, pagamento, entrega, trocas e informações corretas."]
+ ],
+ example:"Imagine que uma padaria queira divulgar seus bolos. Uma pessoa que sabe criar artes pode montar uma publicação com fotos autorizadas, preço, sabores e contato. A padaria paga pelo serviço combinado; não é necessário prometer que a publicação vai gerar um número específico de vendas.",
+ activity:"Uma pessoa é contratada para criar uma arte de divulgação para uma loja. Qual modelo é esse?",
+ options:["Prestação de serviços.","Comércio eletrônico.","Venda automática de visualizações."],
+ answer:0,
+ explanation:"Correto. A pessoa está usando uma habilidade para entregar um serviço combinado com a loja."
+},
+{
+ title:"Aula 3 — Exemplos de serviços e produtos digitais",
+ intro:"Antes de escolher uma área, observe problemas reais que as pessoas precisam resolver. Uma boa oferta explica o que será entregue e para quem aquilo é útil.",
+ parts:[
+  ["Exemplo: artes para redes sociais","Entrega possível: três imagens com texto revisado e tamanho adequado para uma rede social. Combine quantidade, prazo, revisões e preço antes de começar."],
+  ["Exemplo: edição de vídeo","Entrega possível: cortar pausas, organizar trechos e inserir legendas em um vídeo curto. Combine duração, formato e se o cliente fornecerá o material."],
+  ["Exemplo: organização de planilhas","Entrega possível: organizar uma lista de produtos, separar categorias e criar totais simples. Não prometa consultoria contábil ou financeira se não tiver qualificação."],
+  ["Exemplo: material digital","Entrega possível: um checklist de estudos criado por você. Explique o que o arquivo contém, para quem serve e como será entregue."]
+ ],
+ example:"Uma oferta clara poderia dizer: “Organizo uma lista de até 30 produtos em uma planilha, separando nome, categoria e preço. Entrego o arquivo revisado em até três dias.” Isso é mais claro do que dizer apenas “faço serviços digitais”.",
+ activity:"O que torna uma oferta mais clara?",
+ options:["Prometer resultados garantidos.","Explicar exatamente o que será entregue, o prazo e as condições.","Não informar o que está incluído."],
+ answer:1,
+ explanation:"Perfeito. Uma oferta clara ajuda as duas partes a entender o combinado e evita expectativas falsas."
+},
+{
+ title:"Aula 4 — Como dar os primeiros passos com planejamento",
+ intro:"Você não precisa tentar fazer tudo de uma vez. O melhor começo é aprender uma habilidade, praticar e entender se existe alguém que precisa daquele serviço.",
+ parts:[
+  ["1. Escolha uma habilidade para estudar","Pense no que gostaria de aprender: escrita, design, edição, organização de dados ou atendimento. Escolha uma área inicial, sem comprar cursos ou ferramentas por impulso."],
+  ["2. Pratique com um projeto fictício","Crie uma amostra para uma empresa imaginária. Use imagens próprias, gratuitas com licença adequada ou materiais autorizados. Identifique a amostra como demonstração."],
+  ["3. Peça uma opinião","Mostre o trabalho a alguém de confiança e pergunte se está fácil de entender, organizado e adequado ao objetivo. Use a crítica para melhorar."],
+  ["4. Aprenda a combinar o serviço","Antes de aceitar um trabalho, descreva o que será feito, o prazo, o valor, a forma de pagamento e quantas alterações estão incluídas. Se você for menor de idade, envolva um responsável nas decisões, contas e acordos."],
+  ["5. Proteja seus dados e desconfie de promessas","Não pague para “liberar” uma vaga ou receber um trabalho. Não compartilhe senhas, códigos de acesso, documentos ou dados bancários com desconhecidos. Desconfie de ganhos garantidos e pressão para decidir rápido."]
+ ],
+ example:"Plano de prática de uma semana: no primeiro dia, escolher uma habilidade; nos dias seguintes, estudar e praticar; depois, criar uma amostra fictícia; por fim, revisar e anotar o que precisa melhorar. O objetivo é aprender, não garantir dinheiro em poucos dias.",
+ activity:"Qual é um primeiro passo responsável?",
+ options:["Pagar uma taxa para alguém garantir clientes.","Compartilhar senha para provar que você é confiável.","Escolher uma habilidade, estudar e criar uma amostra de prática."],
+ answer:2,
+ explanation:"Isso mesmo. Aprender e praticar antes de assumir compromissos é um começo mais seguro."
+}
+];
+
+let current = 0;
+let completed = JSON.parse(localStorage.getItem("rdz_completed_v1") || "[]");
+
+function openModule(){
+ document.getElementById("classroom").style.display="block";
+ showLesson(0);
+ document.getElementById("classroom").scrollIntoView({behavior:"smooth"});
+}
+function updateProgress(){
+ const count=completed.length;
+ document.getElementById("progressText").textContent=count+" de 4 aulas concluídas";
+ document.getElementById("progressBar").style.width=(count/4*100)+"%";
+}
+function showLesson(index){
+ current=index;
+ document.querySelectorAll(".lesson-link").forEach((b,i)=>b.classList.toggle("active",i===index));
+ const l=lessons[index];
+ let content=`<span class="tag">AULA ${index+1} DE 4</span><h2>${l.title}</h2><p>${l.intro}</p>`;
+ l.parts.forEach(p=>content+=`<h3>${p[0]}</h3><p>${p[1]}</p>`);
+ content+=`<div class="example"><strong>EXEMPLO PRÁTICO</strong><p>${l.example}</p></div>`;
+ content+=`<div class="exercise"><strong>VAMOS VER SE VOCÊ ENTENDEU?</strong><p>${l.activity}</p>`;
+ l.options.forEach((o,i)=>content+=`<label><input type="radio" name="answer" value="${i}">${o}</label>`);
+ content+=`<button class="btn primary" onclick="checkAnswer()">Conferir resposta</button><div class="feedback" id="feedback"></div></div>`;
+ content+=`<p class="note">Marque a aula como concluída depois de estudar e fazer a atividade.</p>`;
+ content+=`<div class="lesson-actions"><button class="btn" onclick="showLesson(${Math.max(0,index-1)})" ${index===0?"disabled":""}>← Aula anterior</button><button class="btn primary" onclick="finishLesson()">${completed.includes(index)?"Aula concluída ✓":"Marcar como concluída"}</button><button class="btn" onclick="showLesson(${Math.min(3,index+1)})" ${index===3?"disabled":""}>Próxima aula →</button></div>`;
+ document.getElementById("lessonContent").innerHTML=content;
+ updateProgress();
+}
+function checkAnswer(){
+ const selected=document.querySelector('input[name="answer"]:checked');
+ const box=document.getElementById("feedback");
+ if(!selected){box.style.display="block";box.textContent="Escolha uma opção antes de conferir.";return;}
+ const l=lessons[current];
+ box.style.display="block";
+ if(Number(selected.value)===l.answer){box.textContent="Resposta correta! "+l.explanation;}
+ else{box.textContent="Ainda não é essa. Leia novamente a explicação da aula e tente outra vez.";}
+}
+function finishLesson(){
+ if(!completed.includes(current)){completed.push(current);localStorage.setItem("rdz_completed_v1",JSON.stringify(completed));}
+ updateProgress();
+ showLesson(current);
+}
+updateProgress();
+</script>
+</body>
+</html>
